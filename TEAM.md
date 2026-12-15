@@ -1,11 +1,17 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Cá nhân · Khổng Tiến Dương (MSHV: 2A202603467)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603467
+
+> Lưu ý: Đây là bài lab cá nhân (MSHV đầy đủ: `2A202603467`, phần chữ số `2202603467` dùng trong cột MSHV theo định dạng chỉ chữ số của `run.py submit-check`, chữ số cuối `7` → lát cắt `new_policy`). Một học viên đảm nhận toàn bộ 5 vai `P1–P5`.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Khổng Tiến Dương | 2202603467 | P1 | Trưởng hợp đồng — `starter/contracts.py` (CP1) |
+| Khổng Tiến Dương | 2202603467 | P2 | Trưởng đo & so cặp — `starter/full_chain.py`, `starter/compare.py` (CP2, CP4) |
+| Khổng Tiến Dương | 2202603467 | P3 | Trưởng quy lỗi — `starter/attribution.py` (CP3) |
+| Khổng Tiến Dương | 2202603467 | P4 | Trưởng sửa sản phẩm — `product/*.py` (CP4, ST2) |
+| Khổng Tiến Dương | 2202603467 | P5 | Trưởng hồ sơ, cổng & demo — `starter/readiness.py`, `submission/*` (CP0, CP5, CP6) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
